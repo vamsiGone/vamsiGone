@@ -1,21 +1,91 @@
+<div align="center">
 
-[![](https://visitcount.itsvg.in/api?id=vamsiGone&icon=9&color=1)](https://visitcount.itsvg.in)
+<img src="./assets/banner.svg" width="100%" alt="Vamsi G, .NET Core Backend Developer" />
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats-sigma-five.vercel.app/api?username=vamsiGone&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=vamsiGone&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=vamsiGone&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=vamsiGone&theme=radical&no-frame=true&no-bg=false&margin-w=4)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=90EE90)](https://linkedin.com/in/vamsi-g-3a18ba278)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=90EE90)](mailto:vamsi.g@intellicredence.com)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=90EE90)](https://github.com/vamsiGone)
+![Views](https://komarev.com/ghpvc/?username=vamsiGone&style=for-the-badge&color=2ea043&label=VIEWS)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+</div>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=vamsiGone&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## `> about.cs`
 
----
+```csharp
+public sealed record Developer
+{
+    public string Name  => "Vamsi G";
+    public string Role  => ".NET Core Backend Developer";
 
+    public string[] Architecture =>
+        ["Clean Architecture", "DDD", "Modular Monolith", "Vertical Slice"];
+
+    public string[] Stack =>
+        ["ASP.NET Core", "EF Core", "SQL Server", "PostgreSQL",
+         "RabbitMQ", "Docker", "GitHub Actions", "OpenTelemetry"];
+
+    public string Motto => "Code. Scale. Optimize. Repeat.";
+}
+```
+
+## `> how_i_build`
+
+```mermaid
+flowchart LR
+    C([Client]) --> API[ASP.NET Core API]
+    subgraph Monolith [Modular Monolith]
+        API --> O[Orders]
+        API --> U[Users]
+        API --> B[Billing]
+    end
+    O & U & B --> DB[(SQL Server / PostgreSQL)]
+    O -. events .-> MQ{{RabbitMQ}}
+    MQ -.-> B
+    API -. traces .-> OT[OpenTelemetry]
+```
+
+## `> tech_stack`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,rabbitmq,postgres,mongodb,mysql,docker,azure,gcp,githubactions&theme=dark&perline=10" alt="Backend, data and cloud" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,tailwind,bootstrap,git,github,figma&theme=dark&perline=10" alt="Frontend and tools" />
+
+</div>
+
+<details>
+<summary><b>More in the toolbox</b></summary>
+<br/>
+
+Java · C · C++ · PHP · jQuery · Swagger · Postman · Cloudflare · Firebase · Netlify · Heroku · Canva
+
+</details>
+
+## `> current_focus`
+
+| | |
+|---|---|
+| 🧱 **Modular monoliths** that are ready to split | 🧠 **Advanced DDD** patterns |
+| 📨 **Event-driven** design with RabbitMQ | 📊 **Observability** with OpenTelemetry |
+| ☁️ **Cloud-native** backend engineering | ⚡ **Performance** and system design |
+
+## `> telemetry`
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=vamsiGone&hide_border=true&background=0D1117&stroke=30363D&ring=ADFF2F&fire=ADFF2F&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=90EE90&sideLabels=90EE90&dates=7D8590" alt="Contribution streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vamsiGone&hide_border=true&bg_color=0D1117&color=90EE90&line=ADFF2F&point=F0F6FC&area=true" width="100%" alt="Activity graph" />
+
+<img src="https://raw.githubusercontent.com/vamsiGone/vamsiGone/output/snake.svg" width="100%" alt="Contribution snake" />
+
+</div>
+
+## `> open_to_collaborate`
+
+`Enterprise backends` `Clean Architecture` `ASP.NET Core APIs` `Distributed systems` `Cloud & DevOps` `Open source`
