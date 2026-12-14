@@ -5,7 +5,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=90EE90)](https://linkedin.com/in/vamsi-g-3a18ba278)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=90EE90)](mailto:vamsi.g@intellicredence.com)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=90EE90)](mailto:vamsigone001@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=90EE90)](https://github.com/vamsiGone)
 ![Views](https://komarev.com/ghpvc/?username=vamsiGone&style=for-the-badge&color=2ea043&label=VIEWS)
 
@@ -80,7 +80,7 @@ Java · C · C++ · PHP · jQuery · Swagger · Postman · Cloudflare · Firebas
 
 <img src="https://streak-stats.demolab.com?user=vamsiGone&hide_border=true&background=0D1117&stroke=30363D&ring=ADFF2F&fire=ADFF2F&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=90EE90&sideLabels=90EE90&dates=7D8590" alt="Contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vamsiGone&hide_border=true&bg_color=0D1117&color=90EE90&line=ADFF2F&point=F0F6FC&area=true" width="100%" alt="Activity graph" />
+<img src="https://raw.githubusercontent.com/vamsiGone/vamsiGone/output/activity.svg" width="100%" alt="Activity graph" />
 
 <img src="https://raw.githubusercontent.com/vamsiGone/vamsiGone/output/snake.svg" width="100%" alt="Contribution snake" />
 
